@@ -93,5 +93,6 @@ We acknowledge the use of:
 - [Yahoo Finance](https://finance.yahoo.com) for financial data.
 - TensorFlow and Scikit-learn for deep learning and data preprocessing.
 - Matplotlib and Seaborn for visualizations.
+-  [Equibles](https://equibles.com): stock  market data API
 
 ---
